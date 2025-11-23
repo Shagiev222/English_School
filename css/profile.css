@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}
+@font-face {
+    font-family: Inter-bold;
+    src: url(../fonts/Inter-Bold.otf);
+}
+@font-face {
+    font-family: Inter-regular;
+    src: url(../fonts/Inter-Regular.otf);
+}
+@font-face {
+    font-family: Inter-medium;
+    src: url(../fonts/Inter-Medium.otf);
+}
+/* @font-face {
+    font-family: Inter-bold;
+    src: url(../fonts/Inter-Bold.otf);
+} */
+body{
+    width: 1920px;
+}
+.header{
+    display: flex;
+    margin-top: 51px;
+    margin-left: 744px;
+}
+.header_text{
+    margin-top: 23px;
+    margin-left: 14px;
+    text-align: center;
+    font-family: Inter-Bold;
+    font-size: 32px;
+    color: #44D549;
+}
+.main{
+    margin-left: 543px;
+    margin-top: 19px;
+    width: 834px;
+    height: 1000px;
+
+}
+.avatar{
+    width: 834px;
+    height: 248px;
+    background-color: #D9D9D9;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+.user_block{
+    margin-top: 27px;
+    margin-left: 3px;
+}
+.user_text{
+    font-family: Inter-Bold;
+    font-size: 32px; 
+}
+.user_registration{
+    font-family: Inter-regular;
+    font-size: 20px;
+    margin-top: 8px;
+}
+.line{
+    width: 834px;
+    height: 3px;
+    background-color: #44D549;
+    margin-top: 35px;
+}
+
+.statistics_text{
+    margin-top: 15px;
+    margin-left: 3px;
+    font-family: Inter-Bold;
+    font-size: 32px; 
+}
+
+.module{
+    box-sizing: border-box;
+    width: 834px;
+    height: 148px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
+    margin-top: 27px;
+    text-align: center;
+}
+.module_text{
+    font-family: Inter-Bold;
+    font-size: 24px;   
+    margin-top: 12px;
+}
+
+.completed{
+    font-family: Inter-regular;
+    font-size: 16px;   
+    margin-top: 5px;
+    opacity: 40%;
+}
+.lesson_block{
+    display: flex;
+    margin-top: 22px;
+    width: 780px;
+    height: 46px;
+    margin-left: 62px;
+    gap: 75px;
+
+}
+.lesson_1{
+    width: 200px;
+    height: 46px;
+    background-color: #44D549;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #FFFFFF;
+    font-family: Inter-Bold;
+    font-size: 20px; 
+    border-radius: 10px;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+
+.lesson_2{
+    background-color: #4D804E;
+}
+.next{
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    text-decoration: none;
+    color: white;
+    background: #2CD8FF;
+    font-size: 32px;
+    width: 500px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-top: 70px;
+    border-radius: 15px;
+    margin-left: 190px;
+}
